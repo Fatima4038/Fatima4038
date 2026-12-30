@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Fatima 👋
 
-<!--
-**Fatima4038/Fatima4038** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Engineering student at the University of Sharjah (graduating 2028), based in Sharjah. I build small web apps end to end and I'm learning how embedded hardware, APIs and dashboards fit together.
 
-Here are some ideas to get you started:
+**Currently building:** GridWise — an early-stage smart energy monitoring project (ESP32 + FastAPI + React).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects:** Habit Quest (gamified habit tracker, live demo), Cafe Pomodoro (study timer, live), Arduino robot car (obstacle avoidance + line following).
+
+**Skills:** Python · C++ · JavaScript · React · FastAPI · SQL · Git · Arduino/ESP32
+
+**Looking for:** Summer 2027 internships in data, AI, or software.
+
+LinkedIn: linkedin.com/in/fatimamaqsood-ahmed
